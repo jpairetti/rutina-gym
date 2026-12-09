@@ -7,3 +7,4 @@ plan semanal y registro de progreso.
 
 - `rutinas/`: rutinas de cada día de entrenamiento.
 - `plan-semanal.md`: qué se entrena cada día de la semana.
+- `progreso.md`: registro de pesos para ver la evolución.
