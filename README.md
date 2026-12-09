@@ -6,3 +6,4 @@ plan semanal y registro de progreso.
 ## Contenido
 
 - `rutinas/`: rutinas de cada día de entrenamiento.
+- `plan-semanal.md`: qué se entrena cada día de la semana.
